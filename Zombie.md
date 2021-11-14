@@ -1,7 +1,4 @@
-몬스터들에 관한 정보 모음
-
-# Zombie (좀비)
-|[목차]<br/>1. [스폰](https://github.com/bbeoljit/Minecraft/wiki/Monsters#1-스폰)<br/>2. 어쩌구저쩌구|
+|[목차]<br/>1. [스폰](https://github.com/bbeoljit/Minecraft/wiki/Zombie#1-스폰)<br/>2. 어쩌구저쩌구|
 |:-:|
 
 
@@ -16,9 +13,6 @@
 ||좀비 머리 (충전된 크리퍼에 의한 사망 시)|
 ||당근, 감자, 철괴 (각 2.5%)
 
-## 1. 스폰
+# 1. 스폰
 잘 스폰한다.
 
-
-
-***
