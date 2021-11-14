@@ -1,4 +1,4 @@
-|[목차]<br/>1. [스폰](https://github.com/bbeoljit/Minecraft/wiki/Zombie#1-스폰)<br/>2. 어쩌구저쩌구|
+|[목차]<br/>1. [스폰](#1-스폰)<br/>2. 어쩌구저쩌구|
 |:-:|
 
 
